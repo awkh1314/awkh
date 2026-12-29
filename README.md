@@ -11,7 +11,7 @@ AWKH connects an AI assistant to devices you own or are explicitly authorized to
 
 ## Personal Edition — local source edition
 
-The separately licensed [AWKH MCP Personal Edition](personal/README.md) runs on your own computer over stdio without a central server. It includes the standalone local action runtime, safety checks, optional owner-defined tasks, and tests. Its source is available under [PolyForm Noncommercial 1.0.0](personal/LICENSE); it does not include the hosted platform, customer data, or commercial deployment source.
+The separately licensed **[AWKH MCP Personal Edition](https://github.com/awkh1314/awkh-mcp-personal)** now has a dedicated public repository with a bilingual quick start, reproducible demo and versioned release. The [original personal source snapshot](personal/README.md) remains available here. The personal edition runs on your own computer over stdio without a central server. It includes the standalone local action runtime, safety checks, optional owner-defined tasks, and tests. Its source is available under [PolyForm Noncommercial 1.0.0](personal/LICENSE); it does not include the hosted platform, customer data, or commercial deployment source.
 
 ## What it does
 
