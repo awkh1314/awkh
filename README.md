@@ -9,6 +9,10 @@ AWKH connects an AI assistant to devices you own or are explicitly authorized to
 - Authentication: OAuth
 - Current public experience version: [`0.1.0-preview`](releases/v0.1.0-preview.md)
 
+## Personal Edition — local source edition
+
+The separately licensed [AWKH MCP Personal Edition](personal/README.md) runs on your own computer over stdio without a central server. It includes the standalone local action runtime, safety checks, optional owner-defined tasks, and tests. Its source is available under [PolyForm Noncommercial 1.0.0](personal/LICENSE); it does not include the hosted platform, customer data, or commercial deployment source.
+
 ## What it does
 
 - **Device management** — inspect and manage enrolled Windows and Linux devices within your authorized scope.
@@ -52,6 +56,6 @@ AWKH is under active development. The hosted public service is provided for test
 
 ## Source and licensing
 
-The proprietary AWKH Core, MCP service, and private-delivery implementation are maintained in a separate private repository. Public visibility of this repository does not grant a license to copy, modify, redistribute, or resell AWKH software.
+The proprietary AWKH Core, MCP service, and private-delivery implementation are maintained in a separate private repository. Except for the separately licensed files in `personal/`, public visibility of this repository does not grant a license to copy, modify, redistribute, or resell AWKH software.
 
-Copyright (c) 2026 AWKH. All rights reserved.
+Copyright (c) 2026 AWKH. All rights reserved except as expressly licensed in `personal/LICENSE`.

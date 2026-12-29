@@ -36,7 +36,7 @@ The workflow requires GitHub Actions to be enabled and the repository's Actions 
 
 ## Publication boundary
 
-This public repository may contain product descriptions, connection instructions, release notes, and public troubleshooting documentation.
+This public repository may contain product descriptions, connection instructions, release notes, and public troubleshooting documentation. The separately versioned `personal/` directory may contain only reviewed local-only Personal Edition code, tests, and instructions, licensed independently under PolyForm Noncommercial 1.0.0. Its version, dependencies, and acceptance do not change or replace the public hosted-experience release metadata.
 
 It must not contain:
 - Official platform proprietary source.
